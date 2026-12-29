@@ -2,7 +2,7 @@
   "schedule": {
     "enabled": true,
     "interval": "daily",
-    "last_updated": "2026-12-27T22:55:50.785212+00:00"
+    "last_updated": "2026-12-29T02:27:09.040732+00:00"
   },
   "crawlers": {
     "NVIDIA": true,
